@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI Procurement Rules & Clause Tracker",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-11-30",
     "checkCadence": "weekly",
     "reportUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/issues/new?template=report-a-change.yml",
     "historyUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/blob/main/CHANGELOG.md",
@@ -446,7 +446,7 @@
       "applies": "GSA-administered solicitations and contracts where the government procures an LLM, chatbot, agentic system or similar tool and government data is processed. Self-deletes when LLM use is internal to the contractor.",
       "summary": "Issued as a class deviation after two drafts (Mar and Jun 2026). Limits access to government data, requires logging, sets a 72-hour notice for material violations and five business days for third-party model deprecation, requires flow-down to subcontractors handling government data, and asks contractors to make reasonable efforts toward accuracy, scientific inquiry and objectivity (the June draft's detailed Unbiased AI terms were dropped). It overrides conflicting commercial terms but does not modify FAR 52.212-4 or GSAR 552.212-4. Formal rulemaking will follow.",
       "implications": [
-        "Clause is being added to MAS contracts through Refresh 34 (Nov 2026)",
+        "Clause is being added to MAS contracts through Refresh 34 (issued 12 Nov 2026)",
         "Map subprocessors and model providers that touch government data",
         "Build 72-hour violation and 5-day deprecation notices into vendor management",
         "Commercial licence terms yield to the clause"
@@ -465,8 +465,8 @@
           "t": "Final clause effective (class deviation)"
         },
         {
-          "d": "2026-11",
-          "t": "MAS Refresh 34 incorporating the clause"
+          "d": "2026-11-12",
+          "t": "MAS Refresh 34 issued (solicitation 47QSMD20R0001)"
         }
       ],
       "clauses": [
@@ -498,6 +498,10 @@
         {
           "t": "Covington: MAS Refresh 34 preview",
           "u": "https://www.insidegovernmentcontracts.com/2026/10/gsa-previews-significant-changes-planned-for-upcoming-multiple-award-schedule-refresh/"
+        },
+        {
+          "t": "GSA eOffer: published MAS solicitations (Refresh 34)",
+          "u": "https://eoffer.gsa.gov/util/publishedsolicitationutil?displaySolList=Y&isMas=Y"
         }
       ]
     },
@@ -724,10 +728,11 @@
       ],
       "short": "US standards work on agent security, interoperability, identity and authorization; overlays still in development.",
       "applies": "Voluntary; expected to inform federal requirements and vendor attestations.",
-      "summary": "NIST's Center for AI Standards and Innovation launched the initiative on 17 Feb 2026. The NCCoE published a concept paper on software and AI agent identity and authorization. SP 800-53 control overlays for single- and multi-agent systems (COSAiS) were still in development as of early 2026.",
+      "summary": "NIST's Center for AI Standards and Innovation launched the initiative on 17 Feb 2026. The NCCoE published a concept paper on software and AI agent identity and authorization. SP 800-53 control overlays for single- and multi-agent systems (COSAiS) were still in development as of early 2026. By Oct 2026 NIST had renamed the center the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI). On 16 Oct 2026 it issued, with NSA and CISA, voluntary key practices for incident readiness in training and evaluating advanced agents, covering least-privilege agent access, tamper-resistant logs and shutdown policies.",
       "implications": [
         "Ask vendors how they will map to forthcoming NIST agent overlays",
-        "Use agent identity and authorization concepts in contract security schedules"
+        "Use agent identity and authorization concepts in contract security schedules",
+        "Use the Oct 2026 incident-readiness practices (least privilege, tamper-resistant logs, shutdown policies) as a checklist for agent contracts"
       ],
       "dates": [
         {
@@ -737,11 +742,17 @@
         {
           "d": "2026-02-17",
           "t": "AI Agent Standards Initiative launched"
+        },
+        {
+          "d": "2026-10-16",
+          "t": "NIST, NSA and CISA key practices for incident readiness and response"
         }
       ],
       "clauses": [
         "agent-identity",
-        "security"
+        "security",
+        "logging",
+        "incident"
       ],
       "sources": [
         {
@@ -751,6 +762,18 @@
         {
           "t": "Cloud Security Alliance research note",
           "u": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ai-agent-standards-federal-framework/"
+        },
+        {
+          "t": "NIST: CAISSI (formerly CAISI)",
+          "u": "https://www.nist.gov/caissi"
+        },
+        {
+          "t": "NIST: incident readiness key practices",
+          "u": "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation"
+        },
+        {
+          "t": "Akin Gump: incident readiness key practices",
+          "u": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/nist-nsa-and-cisa-issue-key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation"
         }
       ]
     },
@@ -767,7 +790,7 @@
       ],
       "short": "The common vocabulary for AI risk that many contracts and questionnaires reference.",
       "applies": "Voluntary for any organization.",
-      "summary": "Organizes AI risk management into Govern, Map, Measure and Manage functions. The Generative AI Profile adds risks and actions specific to generative systems. Often used as the reference point for vendor governance attestations.",
+      "summary": "Organizes AI risk management into Govern, Map, Measure and Manage functions. The Generative AI Profile adds risks and actions specific to generative systems. Often used as the reference point for vendor governance attestations. NIST says AI RMF 1.0 is being revised under the White House AI Action Plan; no timeline has been published.",
       "implications": [
         "Ask vendors to map their controls to the AI RMF functions",
         "Use the GenAI Profile risks as a checklist in evaluations"
@@ -780,6 +803,10 @@
         {
           "d": "2024-07-26",
           "t": "Generative AI Profile released"
+        },
+        {
+          "d": "2026-04-07",
+          "t": "Concept note for a critical-infrastructure profile released"
         }
       ],
       "clauses": [
@@ -807,11 +834,12 @@
       ],
       "short": "A narrower automated decision-making law takes over from Colorado's 2024 AI Act, starting 1 Jan 2027.",
       "applies": "Developers and deployers of automated decision-making technology used for consequential decisions in areas such as employment, housing, credit, insurance, health care and education.",
-      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit. The Attorney General adopted implementing rules on 19 Nov 2026.",
+      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit. The Department of Law adopted final rules on automated decision-making and conversational AI services on 19 Nov 2026; they take effect after an Attorney General opinion and filing with the Secretary of State, and that date has not yet been published.",
       "implications": [
         "Get vendor documentation that supports consumer notices for consequential decisions",
         "Contract for help with consumer requests and AG inquiries",
-        "Re-baseline any compliance work done for the 2024 Act"
+        "Re-baseline any compliance work done for the 2024 Act",
+        "Plan for the final rules to apply alongside the statute; confirm their effective date before relying on it"
       ],
       "dates": [
         {
@@ -820,7 +848,7 @@
         },
         {
           "d": "2026-11-19",
-          "t": "Attorney General adopts implementing rules"
+          "t": "Final ADMT and conversational AI rules adopted (effective date not yet set)"
         },
         {
           "d": "2027-01-01",
@@ -849,6 +877,14 @@
         {
           "t": "Ropes & Gray",
           "u": "https://www.ropesgray.com/en/insights/alerts/2026/05/colorado-scales-back-ai-law-with-targeted-implications-for-health-care"
+        },
+        {
+          "t": "Troutman Pepper Locke: final ADMT rules",
+          "u": "https://www.consumerfinancialserviceslawmonitor.com/2026/11/colorado-finalizes-automated-decision-making-technology-rules-servicing-and-collections-are-in-and-human-review-gets-a-commercial-reasonableness-roadmap/"
+        },
+        {
+          "t": "Ballard Spahr: final ADMT rules",
+          "u": "https://www.cyberadviserblog.com/2026/11/colorado-finalizes-admt-regulations/"
         }
       ]
     },
@@ -1115,15 +1151,20 @@
       ],
       "short": "Frontier developer framework and disclosure duties, aligned closely with California SB 53.",
       "applies": "Large frontier model developers.",
-      "summary": "Signed Dec 2025 and rewritten by a chapter amendment signed 27 Mar 2026. Requires a frontier AI framework and disclosures; fines up to $1M, then $3M. Developers are being directed to register ahead of the January 2027 start.",
+      "summary": "Signed Dec 2025 and rewritten by a chapter amendment signed 27 Mar 2026. Requires a frontier AI framework and disclosures; fines up to $1M, then $3M. DFS opened its registration portal on 10 Nov 2026; large frontier developers must register by 1 Jan 2027, when the Act takes effect.",
       "implications": [
         "Due-diligence evidence when buying from frontier developers",
-        "Incident notice expectations similar to SB 53"
+        "Incident notice expectations similar to SB 53",
+        "Large frontier developers report safety incidents to DFS within 72 hours; align vendor incident notice with that"
       ],
       "dates": [
         {
           "d": "2026-03-27",
           "t": "Chapter amendment signed"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "DFS opens the RAISE registration portal"
         },
         {
           "d": "2027-01-01",
@@ -1146,6 +1187,10 @@
         {
           "t": "KPMG: CA, NY and IL frontier laws",
           "u": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/state-ai-safety-laws-ca-ny-and-il-reg-alert.pdf"
+        },
+        {
+          "t": "NY DFS press release (Nov 2026): RAISE portal",
+          "u": "https://www.dfs.ny.gov/node/449846"
         }
       ]
     },
@@ -1168,7 +1213,8 @@
         "High-risk buys: conformity documentation, instructions for use, logs, human oversight, post-market monitoring cooperation",
         "Downstream documentation from general-purpose model providers",
         "Deployers keep logs and run fundamental-rights impact assessments where required",
-        "Public deployers of Annex III systems: plan the fundamental-rights impact assessment using the Commission template and require providers to supply its inputs"
+        "Public deployers of Annex III systems: plan the fundamental-rights impact assessment using the Commission template and require providers to supply its inputs",
+        "Public buyers: plan to bring existing high-risk systems into compliance by 2 Aug 2030"
       ],
       "dates": [
         {
@@ -1206,6 +1252,10 @@
         {
           "d": "2028-08-02",
           "t": "Annex I product-embedded high-risk obligations apply"
+        },
+        {
+          "d": "2030-08-02",
+          "t": "Legacy high-risk systems used by public authorities must comply"
         }
       ],
       "clauses": [
@@ -1242,6 +1292,10 @@
         {
           "t": "Commission: draft FRIA template",
           "u": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+        },
+        {
+          "t": "Osborne Clarke: AI Act redline with Omnibus changes (PDF)",
+          "u": "https://www.osborneclarke.com/system/files/documents/26/08/11/AI-Act-Redline-Digital-Omnibus-on-AI-%2810-8-2026%29.pdf"
         }
       ]
     },
@@ -1534,16 +1588,21 @@
       ],
       "short": "UK digital regulators set out what they expect from firms launching or partnering with personal AI agents.",
       "applies": "Firms launching personal AI agents in the UK and regulated firms (such as financial services and telecoms) that partner with agent providers.",
-      "summary": "A joint letter to ministers of 16 Nov 2026. Firms must meet existing obligations before launch, keep users in control, and make sure agents do not undermine the resilience of systems they connect to. Firms partnering with agent providers keep their duties to customers, and deployers stay responsible for what their agents do. Not binding, but signals how existing law will be enforced.",
+      "summary": "A joint letter to ministers of 16 Nov 2026. Firms must meet existing obligations before launch, keep users in control, and make sure agents do not undermine the resilience of systems they connect to. Firms partnering with agent providers keep their duties to customers, and deployers stay responsible for what their agents do. On 24 Nov 2026 the CMA said UK consumer law applies to personal AI agents and expects clear disclosure of the access users grant and of who is responsible when an agent errs. Not binding, but signals how existing law will be enforced.",
       "implications": [
         "Set agent scope, permissions and user-control terms in contracts with agent providers",
         "Require resilience and incident terms for agents that connect to your systems",
-        "Do not assume the agent provider carries your regulatory duties"
+        "Do not assume the agent provider carries your regulatory duties",
+        "Terms should state clearly who is responsible when the agent makes a mistake"
       ],
       "dates": [
         {
           "d": "2026-11-16",
           "t": "Joint letter published"
+        },
+        {
+          "d": "2026-11-24",
+          "t": "CMA statement on the first major UK personal-agent launch"
         }
       ],
       "clauses": [
@@ -1551,9 +1610,14 @@
         "agent-identity",
         "oversight",
         "continuity",
-        "incident"
+        "incident",
+        "remedies"
       ],
       "sources": [
+        {
+          "t": "DRCF: joint letter on personal AI agents",
+          "u": "https://www.drcf.org.uk/publications/joint-statements/drcf-joint-letter-personal-ai-agents"
+        },
         {
           "t": "Regulation Tomorrow (Norton Rose Fulbright)",
           "u": "https://www.regulationtomorrow.com/2026/11/drcf-letter-on-personal-ai-agents/"
@@ -1561,6 +1625,10 @@
         {
           "t": "LexisNexis",
           "u": "https://www.lexisnexis.co.uk/legal/news/drcf-regulators-set-out-expectations-for-firms-launching-personal-ai-agents"
+        },
+        {
+          "t": "CMA: statement on UK launch of a personal AI agent",
+          "u": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/"
         }
       ]
     },
@@ -1622,10 +1690,11 @@
       ],
       "short": "Federal guidance for AI systems that take actions, extending the generative AI guide.",
       "applies": "Government of Canada institutions.",
-      "summary": "Published 22 May 2026. Distinguishes agentic from generative AI, requires checking whether the Directive on Automated Decision-Making applies, and stresses training and acting only within existing authorities.",
+      "summary": "Published 22 May 2026. Distinguishes agentic from generative AI, requires checking whether the Directive on Automated Decision-Making applies, and stresses training and acting only within existing authorities. Built on two principles: bounded autonomy (limited permissions and scope) and recoverability (logging, pause mechanisms and safe failure), with human checkpoints and monitoring for drift.",
       "implications": [
         "Define what authority an agent acts under",
-        "Training and oversight for staff supervising agents"
+        "Training and oversight for staff supervising agents",
+        "Scope agent permissions and require logging and pause mechanisms so actions can be reversed"
       ],
       "dates": [
         {
@@ -1636,12 +1705,13 @@
       "clauses": [
         "agent-limits",
         "oversight",
-        "agent-identity"
+        "agent-identity",
+        "logging"
       ],
       "sources": [
         {
           "t": "Canada.ca: Guide on the Use of Agentic AI",
-          "u": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-agentic-artificial-antelligence.html"
+          "u": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-agentic-artificial-antelligence.html"
         },
         {
           "t": "Canada.ca: progress on AI in government",
@@ -1737,6 +1807,10 @@
           "u": "https://www.cac.gov.cn/2026-05/08/c_1779979789472520.htm"
         },
         {
+          "t": "CAC: full text (Chinese)",
+          "u": "https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm"
+        },
+        {
           "t": "CAC: official Q&A (Chinese)",
           "u": "https://www.cac.gov.cn/2026-05/08/c_1779979789738376.htm"
         },
@@ -1815,16 +1889,17 @@
       "jur": "Asia-Pacific",
       "type": "Binding policy",
       "status": "force",
-      "agentic": false,
+      "agentic": true,
       "buyers": [
         "public"
       ],
       "short": "Sets the conditions for selling generative AI to Japanese national government bodies.",
       "applies": "Japanese national government ministries and agencies, and their generative AI suppliers.",
-      "summary": "Version 2.0 was adopted 12 Jun 2026 and took effect 1 Sep 2026. It sits under the AI Promotion Act, which has no penalties, so procurement specifications are the main channel for binding requirements. The Digital Agency runs an AI consultation desk for risk assessment.",
+      "summary": "Version 2.0 was adopted 12 Jun 2026 and took effect 1 Sep 2026. It sits under the AI Promotion Act, which has no penalties, so procurement specifications are the main channel for binding requirements. The Digital Agency runs an AI consultation desk for risk assessment. Version 2.0 brings AI agents into the governance framework. Where staff can build agents, ministries must either restrict agents that act without a person checking the output or require notice before use, and new agents must be reported to the Chief AI Officer.",
       "implications": [
         "Expect requirements in specifications rather than statute",
-        "Risk assessment support for agencies"
+        "Risk assessment support for agencies",
+        "Products that let staff build agents need controls to restrict unsupervised agents and to report them"
       ],
       "dates": [
         {
@@ -1844,7 +1919,8 @@
         "data-use",
         "docs",
         "security",
-        "testing"
+        "testing",
+        "agent-limits"
       ],
       "sources": [
         {
@@ -1854,6 +1930,10 @@
         {
           "t": "Digital Policy Alert",
           "u": "https://digitalpolicyalert.org/event/40638-guidelines-for-procurement-and-utilisation-of-generative-ai-for-evolution-and-innovation-of-government-administration-enters-into-force"
+        },
+        {
+          "t": "Digital Agency: v2.0 revision summary (Japanese, PDF)",
+          "u": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/8b8d1635-cea3-4d36-bb9a-bac732779d1e/5107818b/20260612_meeting_executive_guideline_02.pdf"
         }
       ]
     },
