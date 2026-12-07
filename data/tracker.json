@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI Procurement Rules & Clause Tracker",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-07",
     "checkCadence": "weekly",
     "reportUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/issues/new?template=report-a-change.yml",
     "historyUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/blob/main/CHANGELOG.md",
@@ -1139,6 +1139,104 @@
       ]
     },
     {
+      "id": "ca-eo-n-5-26",
+      "name": "California Executive Order N-5-26: Trusted AI procurement",
+      "jur": "US State",
+      "type": "Binding policy",
+      "status": "proposed",
+      "agentic": false,
+      "buyers": [
+        "public"
+      ],
+      "short": "California agencies told to design AI vendor certifications for state contracts on illegal content, harmful bias and civil rights.",
+      "applies": "California state agencies and the AI vendors that sell to them.",
+      "summary": "Signed 30 Mar 2026 and effective immediately. Directed the Departments of General Services and Technology to recommend, within 120 days, new certifications letting vendors attest to and explain their safeguards against illegal content (such as CSAM and non-consensual intimate imagery), harmful bias or weak governance, and civil-rights and civil-liberties violations. GovOps was asked to recommend contractor-responsibility reforms, and the State CISO may review federal supply-chain-risk designations of AI companies. The order itself places no direct duty on vendors; the Governor decides whether to adopt the certifications.",
+      "implications": [
+        "Expect state solicitations to ask for attestations on illegal-content, bias and civil-rights safeguards",
+        "Ask vendors for documented governance and bias controls that could support such an attestation",
+        "A federal supply-chain-risk designation may not bar a vendor from California contracts"
+      ],
+      "dates": [
+        {
+          "d": "2026-03-30",
+          "t": "Signed; effective immediately"
+        },
+        {
+          "d": "2026-07",
+          "t": "Certification and contractor-responsibility recommendations due (120 days)"
+        }
+      ],
+      "clauses": [
+        "compliance",
+        "testing",
+        "docs",
+        "supply-chain"
+      ],
+      "sources": [
+        {
+          "t": "Executive Order N-5-26 (PDF)",
+          "u": "https://www.gov.ca.gov/wp-content/uploads/2026/03/3.30-FINAL-Trusted-AI-Procurement-EO-N-5-26.pdf"
+        },
+        {
+          "t": "Ropes & Gray: AI vendor certification framework",
+          "u": "https://www.ropesgray.com/en/insights/alerts/2026/04/newsom-signs-executive-order-establishing-ai-vendor-certification-and-procurement-framework"
+        },
+        {
+          "t": "DLA Piper: AI procurement standards",
+          "u": "https://www.dlapiper.com/en-us/insights/publications/2026/04/california-governor-issues-executive-order-on-ai-procurement-standards"
+        }
+      ]
+    },
+    {
+      "id": "or-eo-26-26",
+      "name": "Oregon Executive Order 26-26: Responsible AI procurement standards for state government",
+      "jur": "US State",
+      "type": "Binding policy",
+      "status": "proposed",
+      "agentic": false,
+      "buyers": [
+        "public"
+      ],
+      "short": "Oregon's state CIO must set third-party AI safety review criteria for state AI purchases.",
+      "applies": "Oregon state agencies buying or using AI, especially frontier models, and their vendors.",
+      "summary": "Signed 23 Sep 2026 and effective immediately. Directs the State Chief Information Officer to develop standards or criteria for third-party review of AI safety, assess whether a kill-switch requirement for frontier models is viable, and develop further safeguards for buying and using frontier AI. An implementation proposal is due within 90 days. The order stays in effect until the Governor ends it, with a review every three months.",
+      "implications": [
+        "Expect requests for independent third-party safety review evidence for frontier models",
+        "Be ready to describe shutdown or kill-switch capabilities",
+        "Watch for the CIO's implementation proposal before relying on specific terms"
+      ],
+      "dates": [
+        {
+          "d": "2026-09-23",
+          "t": "Signed; effective immediately"
+        },
+        {
+          "d": "2026-12",
+          "t": "State CIO implementation proposal due (90 days)"
+        }
+      ],
+      "clauses": [
+        "testing",
+        "agent-limits",
+        "compliance",
+        "audit"
+      ],
+      "sources": [
+        {
+          "t": "Oregon Governor: EO on AI safety and oversight",
+          "u": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-issues-executive-order-to-advance-ai-safety-and-oversight"
+        },
+        {
+          "t": "KATU: Kotek AI procurement order",
+          "u": "https://katu.com/news/politics/kotek-issues-executive-order-establishing-ai-procurement-safeguards-for-oregon-government"
+        },
+        {
+          "t": "GovTech: Oregon moves on frontier AI",
+          "u": "https://www.govtech.com/artificial-intelligence/oregon-is-latest-state-to-move-on-frontier-ai-regulation"
+        }
+      ]
+    },
+    {
       "id": "ny-raise",
       "name": "New York RAISE Act (as amended)",
       "jur": "US State",
@@ -1939,21 +2037,22 @@
     },
     {
       "id": "au-policy",
-      "name": "Australia Policy for Responsible Use of AI in Government v2.0, AI procurement guidance and DTA model clauses",
+      "name": "Australia Policy for Responsible Use of AI in Government v2.0, AI procurement guidance, DTA model clauses and agentic AI addendum",
       "jur": "Asia-Pacific",
       "type": "Binding policy",
       "status": "phased",
-      "agentic": false,
+      "agentic": true,
       "buyers": [
         "public"
       ],
       "short": "Mandatory impact assessments and accountable officials, backed by procurement guidance and model clauses.",
       "applies": "Non-corporate Commonwealth entities (with some defence and intelligence exceptions).",
-      "summary": "Version 2.0 took effect 15 Dec 2025 with an AI Impact Assessment Tool, guidance on AI procurement and a procurement checklist. The DTA's AI model clauses (Mar 2025) cover bespoke AI systems and software with integrated AI, including human oversight requirements and limits on specified products.",
+      "summary": "Version 2.0 took effect 15 Dec 2025 with an AI Impact Assessment Tool, guidance on AI procurement and a procurement checklist. The DTA's AI model clauses (Mar 2025) cover bespoke AI systems and software with integrated AI, including human oversight requirements and limits on specified products. On 4 Jun 2026 the DTA added an agentic AI addendum to its AI technical standard, which agencies are expected to apply. It covers governance and system design, data and memory management, evaluation, real-time human monitoring, and the ability to pause or safely shut down agents, with controls scaled to the use case.",
       "implications": [
         "Use DTA model clauses as the base AI schedule",
         "Supplier transparency and reporting to support impact assessments",
-        "In-scope use cases need a completed AI impact assessment by 15 Dec 2026"
+        "In-scope use cases need a completed AI impact assessment by 15 Dec 2026",
+        "For agentic systems, require supplier support for real-time monitoring, intervention and safe shutdown in line with the DTA agentic addendum"
       ],
       "dates": [
         {
@@ -1969,6 +2068,10 @@
           "t": "First new mandatory requirement applies"
         },
         {
+          "d": "2026-06-04",
+          "t": "DTA agentic AI addendum to the AI technical standard published"
+        },
+        {
           "d": "2026-12-15",
           "t": "AI impact assessments required for in-scope use cases"
         }
@@ -1978,7 +2081,8 @@
         "oversight",
         "docs",
         "data-use",
-        "ip-outputs"
+        "ip-outputs",
+        "agent-limits"
       ],
       "sources": [
         {
@@ -1996,6 +2100,14 @@
         {
           "t": "digital.gov.au: AI impact assessment tool",
           "u": "https://www.digital.gov.au/ai/impact-assessment-tool/introduction"
+        },
+        {
+          "t": "DTA: technical guidance for trustworthy AI agents (Jun 2026)",
+          "u": "https://www.dta.gov.au/articles/trustworthy-ai-agents-new-technical-guidance"
+        },
+        {
+          "t": "digital.gov.au: Agentic AI addendum to the AI technical standard",
+          "u": "https://www.digital.gov.au/policy/ai/agentic-ai-addendum"
         }
       ]
     },
