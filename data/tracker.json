@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI Procurement Rules & Clause Tracker",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "checkCadence": "weekly",
     "reportUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/issues/new?template=report-a-change.yml",
     "historyUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/blob/main/CHANGELOG.md",
@@ -1495,17 +1495,18 @@
         "public",
         "private"
       ],
-      "short": "Software, including AI, becomes a 'product' for strict liability; national laws due Dec 2026.",
+      "short": "Software, including AI, becomes a 'product' for strict liability; the Dec 2026 transposition deadline has passed, but many member states are late.",
       "applies": "Manufacturers and others in the supply chain of products, now including software and AI systems.",
-      "summary": "Member states must transpose by 9 Dec 2026. Software and AI systems are covered, defects can arise from updates or lack of them, and courts get disclosure and presumption tools that ease claimants' burden.",
+      "summary": "Member states had to transpose by 9 Dec 2026, and the new rules cover products placed on the market after that date. Software and AI systems are covered, defects can arise from updates or lack of them, and courts get disclosure and presumption tools that ease claimants' burden. At the deadline only a minority of member states, including Germany and Italy, had finished transposing; several others had not yet published a draft. Where a state is late, claimants generally cannot rely on the Directive directly against a private supplier, but national courts must read existing law in line with it.",
       "implications": [
         "Revisit liability allocation, indemnities and caps for AI components",
-        "Update and patch obligations matter for liability"
+        "Update and patch obligations matter for liability",
+        "Check whether each relevant member state has transposed before relying on national product liability terms; draft contracts to the Directive's standard rather than waiting"
       ],
       "dates": [
         {
           "d": "2026-12-09",
-          "t": "Transposition deadline"
+          "t": "Transposition deadline (missed by many member states)"
         }
       ],
       "clauses": [
@@ -1517,6 +1518,14 @@
         {
           "t": "Directive (EUR-Lex)",
           "u": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
+        },
+        {
+          "t": "Faegre Drinker: PLD transposition progress report, Dec 2026 update",
+          "u": "https://www.faegredrinker.com/en/insights/publications/2026/12/transposing-the-eu-new-product-liability-directive-a-member-state-progress-report-december-2026-update"
+        },
+        {
+          "t": "Linklaters: Product liability at the PLD transposition deadline",
+          "u": "https://www.linklaters.com/insights/publications/2026/december/ready-or-not-product-liability-at-the-pld-transposition-deadline"
         }
       ]
     },
