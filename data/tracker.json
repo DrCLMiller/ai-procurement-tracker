@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI Procurement Rules & Clause Tracker",
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-21",
     "checkCadence": "weekly",
     "reportUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/issues/new?template=report-a-change.yml",
     "historyUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/blob/main/CHANGELOG.md",
@@ -834,12 +834,12 @@
       ],
       "short": "A narrower automated decision-making law takes over from Colorado's 2024 AI Act, starting 1 Jan 2027.",
       "applies": "Developers and deployers of automated decision-making technology used for consequential decisions in areas such as employment, housing, credit, insurance, health care and education.",
-      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit. The Department of Law adopted final rules on automated decision-making and conversational AI services on 19 Nov 2026; they take effect after an Attorney General opinion and filing with the Secretary of State, and that date has not yet been published.",
+      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit. The Department of Law adopted final rules on automated decision-making and conversational AI services on 19 Nov 2026 and filed them on 9 Dec 2026. The ADMT rules take effect on 14 Jan 2027, and the Attorney General has said it will not enforce them for the first three months.",
       "implications": [
         "Get vendor documentation that supports consumer notices for consequential decisions",
         "Contract for help with consumer requests and AG inquiries",
         "Re-baseline any compliance work done for the 2024 Act",
-        "Plan for the final rules to apply alongside the statute; confirm their effective date before relying on it"
+        "Plan for the ADMT rules to apply from 14 Jan 2027, alongside the statute's 1 Jan 2027 start"
       ],
       "dates": [
         {
@@ -848,11 +848,19 @@
         },
         {
           "d": "2026-11-19",
-          "t": "Final ADMT and conversational AI rules adopted (effective date not yet set)"
+          "t": "Final ADMT and conversational AI rules adopted"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "Final rules filed after Attorney General opinion"
         },
         {
           "d": "2027-01-01",
           "t": "Applies to consequential decisions made on or after this date"
+        },
+        {
+          "d": "2027-01-14",
+          "t": "ADMT rules take effect (no AG enforcement for first three months)"
         }
       ],
       "clauses": [
@@ -865,6 +873,10 @@
         {
           "t": "Colorado AG: ADAI rulemaking",
           "u": "https://coag.gov/ai/"
+        },
+        {
+          "t": "Colorado AG: cover letter on final ADMT and chatbot rules (11 Dec 2026)",
+          "u": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
         },
         {
           "t": "Colorado General Assembly: SB26-189",
@@ -1458,10 +1470,11 @@
       ],
       "short": "Cloud and data-processing switching rights, plus limits on unfair data terms; switching charges end Jan 2027.",
       "applies": "Providers of data processing services (including cloud-hosted AI) and B2B data-sharing contracts.",
-      "summary": "Applies from 12 Sep 2025. Customers gain the right to switch providers, with transition and portability support, and switching charges must be removed from 12 Jan 2027. Unfair unilateral data-sharing terms imposed on another business are not binding.",
+      "summary": "Applies from 12 Sep 2025. Customers gain the right to switch providers, with transition and portability support, and switching charges must be removed from 12 Jan 2027. Unfair unilateral data-sharing terms imposed on another business are not binding. The Commission has published non-binding standard contractual clauses for cloud contracts covering switching and exit, termination, security and business continuity, non-dispersion, non-amendment and liability.",
       "implications": [
         "Switching and portability terms for cloud-delivered AI",
-        "Plan for removal of switching charges in 2027 renewals"
+        "Plan for removal of switching charges in 2027 renewals",
+        "Use the Commission's standard contractual clauses for cloud contracts as a baseline for switching and exit terms"
       ],
       "dates": [
         {
@@ -1481,6 +1494,10 @@
         {
           "t": "Data Act (EUR-Lex)",
           "u": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj"
+        },
+        {
+          "t": "European Commission: model contractual terms and standard contractual clauses for cloud contracts",
+          "u": "https://digital-strategy.ec.europa.eu/en/library/recommendation-non-binding-model-contractual-terms-data-access-and-use-and-non-binding-standard"
         }
       ]
     },
@@ -2060,7 +2077,7 @@
       "implications": [
         "Use DTA model clauses as the base AI schedule",
         "Supplier transparency and reporting to support impact assessments",
-        "In-scope use cases need a completed AI impact assessment by 15 Dec 2026",
+        "New in-scope use cases need an AI impact assessment before deployment from Dec 2026; existing unassessed use cases must be assessed by 30 Apr 2027",
         "For agentic systems, require supplier support for real-time monitoring, intervention and safe shutdown in line with the DTA agentic addendum"
       ],
       "dates": [
@@ -2083,6 +2100,10 @@
         {
           "d": "2026-12-15",
           "t": "AI impact assessments required for in-scope use cases"
+        },
+        {
+          "d": "2027-04-30",
+          "t": "Existing unassessed use cases must be scoped and assessed"
         }
       ],
       "clauses": [
@@ -2117,6 +2138,10 @@
         {
           "t": "digital.gov.au: Agentic AI addendum to the AI technical standard",
           "u": "https://www.digital.gov.au/policy/ai/agentic-ai-addendum"
+        },
+        {
+          "t": "digital.gov.au: AI use case impact assessment requirements",
+          "u": "https://www.digital.gov.au/ai/ai-in-government-policy/ai-use-case-impact-assessment"
         }
       ]
     },
