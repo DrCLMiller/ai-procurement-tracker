@@ -1,5 +1,6 @@
 # Change log
 
+2026-12-28: Weekly review, 39 rules checked. Proposed: 3 rule updates (Colorado SB 26-189: xAI dropped its federal challenge in Dec 2026; Five Eyes agentic AI guidance: updated edition of Dec 2026 covers agent harnesses and managed AI service providers; NIST AI RMF: draft SI RMF 2.0 released 9 Dec 2026, comments due 8 Feb 2027). No new entries.
 2026-12-21: Weekly review, 39 rules checked. Proposed: 3 rule updates (Colorado SB 26-189: final ADMT rules filed 9 Dec 2026 and take effect 14 Jan 2027; Australia AI policy: 30 Apr 2027 deadline for assessing existing use cases; EU Data Act: Commission standard contractual clauses for cloud switching). No new entries.
 2026-12-14: Weekly review, 39 rules checked. Proposed: 1 rule update (EU Product Liability Directive: transposition deadline passed on 9 Dec 2026 with many member states late; summary, implication and sources updated). No new entries.
 2026-12-07: Weekly review, 39 rules checked (37 existing plus 2 new). Proposed: 1 rule update (Australia: DTA agentic AI addendum of Jun 2026 added, rule now flagged agentic) and 2 new entries (California EO N-5-26 on AI vendor certifications; Oregon EO 26-26 on AI procurement standards).
