@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI Procurement Rules & Clause Tracker",
-    "lastVerified": "2026-12-21",
+    "lastVerified": "2026-12-28",
     "checkCadence": "weekly",
     "reportUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/issues/new?template=report-a-change.yml",
     "historyUrl": "https://github.com/DrCLMiller/ai-procurement-tracker/blob/main/CHANGELOG.md",
@@ -683,17 +683,22 @@
       ],
       "short": "The first joint government security guidance written specifically for agentic AI.",
       "applies": "Developers, vendors and operators of agentic AI; aimed at government and critical infrastructure but widely applicable.",
-      "summary": "Co-authored by CISA, NSA and the cyber agencies of Australia, Canada, New Zealand and the UK. Names five risk categories (privilege, design and configuration, behavior, structural, accountability) and recommends more than 100 practices, including incremental adoption starting with low-risk tasks. Not binding, but likely to shape procurement security requirements.",
+      "summary": "Co-authored by CISA, NSA and the cyber agencies of Australia, Canada, New Zealand and the UK. Names five risk categories (privilege, design and configuration, behavior, structural, accountability) and recommends more than 100 practices, including incremental adoption starting with low-risk tasks. Not binding, but likely to shape procurement security requirements. An updated edition in Dec 2026 extends the scope to the agent harness (the orchestration and control layer) and to managed AI service providers, and adds a case study on keeping agents within scope.",
       "implications": [
         "Require a verifiable identity per agent and least-privilege, short-lived credentials",
         "Human approval checkpoints for high-impact actions",
         "Independent monitoring that cross-checks agent reports against system logs",
-        "Vet third-party tools and data sources the agent can reach"
+        "Vet third-party tools and data sources the agent can reach",
+        "Cover the agent harness and any managed AI service provider in security and governance terms"
       ],
       "dates": [
         {
           "d": "2026-05-01",
           "t": "Published"
+        },
+        {
+          "d": "2026-12",
+          "t": "Updated edition adds harness, managed-provider and containment guidance"
         }
       ],
       "clauses": [
@@ -712,6 +717,14 @@
         {
           "t": "Mayer Brown summary",
           "u": "https://www.mayerbrown.com/en/insights/publications/2026/06/multi-agency-guidance-on-securing-agentic-ai-systems"
+        },
+        {
+          "t": "NCSC New Zealand: updated edition (Dec 2026)",
+          "u": "https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/"
+        },
+        {
+          "t": "Cloud Security Alliance: what changed in the Dec 2026 revision",
+          "u": "https://labs.cloudsecurityalliance.org/research/csa-research-note-five-eyes-agentic-ai-guidance-dec-revision/"
         }
       ]
     },
@@ -790,10 +803,11 @@
       ],
       "short": "The common vocabulary for AI risk that many contracts and questionnaires reference.",
       "applies": "Voluntary for any organization.",
-      "summary": "Organizes AI risk management into Govern, Map, Measure and Manage functions. The Generative AI Profile adds risks and actions specific to generative systems. Often used as the reference point for vendor governance attestations. NIST says AI RMF 1.0 is being revised under the White House AI Action Plan; no timeline has been published.",
+      "summary": "Organizes AI risk management into Govern, Map, Measure and Manage functions. The Generative AI Profile adds risks and actions specific to generative systems. Often used as the reference point for vendor governance attestations. On 9 Dec 2026 NIST released a draft successor, renamed the Super Intelligence Risk Management Framework (SI RMF 2.0), for comment until 8 Feb 2027. The draft keeps the four functions, stays backward-compatible with 1.0 and adds coverage of agentic and generative systems.",
       "implications": [
         "Ask vendors to map their controls to the AI RMF functions",
-        "Use the GenAI Profile risks as a checklist in evaluations"
+        "Use the GenAI Profile risks as a checklist in evaluations",
+        "Expect vendor attestations to shift to SI RMF 2.0 once final; mappings to 1.0 should carry over"
       ],
       "dates": [
         {
@@ -807,6 +821,14 @@
         {
           "d": "2026-04-07",
           "t": "Concept note for a critical-infrastructure profile released"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "Draft SI RMF 2.0 released for comment"
+        },
+        {
+          "d": "2027-02-08",
+          "t": "Comment period on draft SI RMF 2.0 closes"
         }
       ],
       "clauses": [
@@ -818,6 +840,14 @@
         {
           "t": "NIST AI RMF",
           "u": "https://www.nist.gov/itl/ai-risk-management-framework"
+        },
+        {
+          "t": "NIST: draft SI RMF 2.0 announcement",
+          "u": "https://www.nist.gov/node/1914251"
+        },
+        {
+          "t": "Foley & Lardner: what the draft SI RMF 2.0 means",
+          "u": "https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/"
         }
       ]
     },
@@ -834,7 +864,7 @@
       ],
       "short": "A narrower automated decision-making law takes over from Colorado's 2024 AI Act, starting 1 Jan 2027.",
       "applies": "Developers and deployers of automated decision-making technology used for consequential decisions in areas such as employment, housing, credit, insurance, health care and education.",
-      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit. The Department of Law adopted final rules on automated decision-making and conversational AI services on 19 Nov 2026 and filed them on 9 Dec 2026. The ADMT rules take effect on 14 Jan 2027, and the Attorney General has said it will not enforce them for the first three months.",
+      "summary": "Signed 14 May 2026. Drops the 2024 law's high-risk framework and duty of care in favor of transparency obligations and consumer rights. Enforced by the Attorney General as a deceptive trade practice, with notice and a 60-day cure period where cure is possible. Enforcement of the old law was stayed after a federal suit; xAI, which brought that suit, dropped it in Dec 2026. The Department of Law adopted final rules on automated decision-making and conversational AI services on 19 Nov 2026 and filed them on 9 Dec 2026. The ADMT rules take effect on 14 Jan 2027, and the Attorney General has said it will not enforce them for the first three months.",
       "implications": [
         "Get vendor documentation that supports consumer notices for consequential decisions",
         "Contract for help with consumer requests and AG inquiries",
@@ -853,6 +883,10 @@
         {
           "d": "2026-12-09",
           "t": "Final rules filed after Attorney General opinion"
+        },
+        {
+          "d": "2026-12",
+          "t": "xAI drops its federal challenge to the Colorado law"
         },
         {
           "d": "2027-01-01",
@@ -897,6 +931,14 @@
         {
           "t": "Ballard Spahr: final ADMT rules",
           "u": "https://www.cyberadviserblog.com/2026/11/colorado-finalizes-admt-regulations/"
+        },
+        {
+          "t": "Law360: xAI abandons challenge to Colorado AI law",
+          "u": "https://www.law360.com/articles/2569988/musk-s-xai-abandons-challenge-to-colo-ai-bias-law"
+        },
+        {
+          "t": "Bloomberg Law: suit challenging Colorado AI law ends",
+          "u": "https://news.bgov.com/daily-labor-report/musk-led-suit-challenging-colorado-ai-law-ends-as-doj-drops-out"
         }
       ]
     },
